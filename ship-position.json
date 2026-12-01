@@ -1,14 +1,14 @@
 {
   "mmsi": 311000267,
-  "lat": -25.95461,
-  "lon": 153.49386,
-  "speedKnots": 14.3,
+  "lat": -22.88475,
+  "lon": 152.018,
+  "speedKnots": 16.3,
   "courseDegrees": null,
   "destination": "AIRLIE",
   "destinationCode": "AIRLIE",
-  "reportedAt": "2026-11-30T13:21:32Z",
+  "reportedAt": "2026-12-01T04:04:20Z",
   "source": "CruiseMapper (AIS; approximate timestamp)",
-  "lastKnownSpeedKnots": 15.8,
+  "lastKnownSpeedKnots": 14.3,
   "lastKnownMotionAt": "2026-10-30T11:27:36Z",
   "lastKnownCourseDegrees": 56.9
 }
