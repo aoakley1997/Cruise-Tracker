@@ -1,14 +1,14 @@
 {
   "mmsi": 311000267,
-  "lat": -23.97007,
-  "lon": 161.08083,
-  "speedKnots": 13.3,
+  "lat": -23.54881,
+  "lon": 162.45727,
+  "speedKnots": 13.2,
   "courseDegrees": null,
   "destination": "AU",
   "destinationCode": "AU",
-  "reportedAt": "2026-12-05T18:42:59Z",
+  "reportedAt": "2026-12-06T00:39:52Z",
   "source": "CruiseMapper (AIS; approximate timestamp)",
-  "lastKnownSpeedKnots": 13.9,
+  "lastKnownSpeedKnots": 13.3,
   "lastKnownMotionAt": "2026-10-30T11:27:36Z",
   "lastKnownCourseDegrees": 56.9
 }
