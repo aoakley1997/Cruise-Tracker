@@ -1,14 +1,14 @@
 {
   "mmsi": 311000267,
-  "lat": -20.1256,
-  "lon": 169.54542,
-  "speedKnots": 14.1,
+  "lat": -17.875228333333332,
+  "lon": 168.17038,
+  "speedKnots": 13.0,
   "courseDegrees": null,
-  "destination": "AU",
-  "destinationCode": "AU",
-  "reportedAt": "2026-12-08T06:50:19Z",
+  "destination": "PORT",
+  "destinationCode": "PORT",
+  "reportedAt": "2026-12-08T18:48:19Z",
   "source": "CruiseMapper (AIS; approximate timestamp)",
-  "lastKnownSpeedKnots": 16.1,
+  "lastKnownSpeedKnots": 14.1,
   "lastKnownMotionAt": "2026-10-30T11:27:36Z",
   "lastKnownCourseDegrees": 56.9
 }
