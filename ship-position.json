@@ -1,14 +1,14 @@
 {
   "mmsi": 311000267,
-  "lat": -24.19764,
-  "lon": 156.80987,
-  "speedKnots": 18.4,
+  "lat": -27.10992,
+  "lon": 153.33262,
+  "speedKnots": 14.5,
   "courseDegrees": null,
   "destination": null,
   "destinationCode": null,
-  "reportedAt": "2026-12-11T01:10:27Z",
+  "reportedAt": "2026-12-11T18:01:25Z",
   "source": "CruiseMapper (AIS; approximate timestamp)",
-  "lastKnownSpeedKnots": 17.7,
+  "lastKnownSpeedKnots": 18.4,
   "lastKnownMotionAt": "2026-10-30T11:27:36Z",
   "lastKnownCourseDegrees": 56.9
 }
