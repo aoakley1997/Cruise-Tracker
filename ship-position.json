@@ -1,14 +1,14 @@
 {
   "mmsi": 311000267,
-  "lat": -20.50594,
-  "lon": 169.55213,
-  "speedKnots": 18.2,
+  "lat": -22.28677,
+  "lon": 168.17618,
+  "speedKnots": 17.5,
   "courseDegrees": null,
-  "destination": "VU",
-  "destinationCode": "VU",
-  "reportedAt": "2026-12-17T07:10:02Z",
+  "destination": null,
+  "destinationCode": null,
+  "reportedAt": "2026-12-17T14:34:45Z",
   "source": "CruiseMapper (AIS; approximate timestamp)",
-  "lastKnownSpeedKnots": 15.4,
+  "lastKnownSpeedKnots": 18.2,
   "lastKnownMotionAt": "2026-10-30T11:27:36Z",
   "lastKnownCourseDegrees": 56.9
 }
