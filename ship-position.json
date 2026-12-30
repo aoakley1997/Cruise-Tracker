@@ -1,14 +1,14 @@
 {
   "mmsi": 311000267,
-  "lat": -23.04356,
-  "lon": 164.14737,
-  "speedKnots": 12.9,
+  "lat": -22.5033,
+  "lon": 165.93184,
+  "speedKnots": 12.3,
   "courseDegrees": null,
   "destination": "NOUMEA",
   "destinationCode": "NOUMEA",
-  "reportedAt": "2026-12-30T08:18:42Z",
+  "reportedAt": "2026-12-30T16:24:08Z",
   "source": "CruiseMapper (AIS; approximate timestamp)",
-  "lastKnownSpeedKnots": 13.6,
+  "lastKnownSpeedKnots": 12.9,
   "lastKnownMotionAt": "2026-10-30T11:27:36Z",
   "lastKnownCourseDegrees": 56.9
 }
