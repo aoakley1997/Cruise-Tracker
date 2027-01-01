@@ -1,14 +1,14 @@
 {
   "mmsi": 311000267,
-  "lat": -20.19509,
-  "lon": 169.65705,
-  "speedKnots": 14.6,
+  "lat": -18.55595,
+  "lon": 168.38428,
+  "speedKnots": 13.0,
   "courseDegrees": null,
-  "destination": "VU",
-  "destinationCode": "VU",
-  "reportedAt": "2027-01-01T06:26:12Z",
+  "destination": "PORT",
+  "destinationCode": "PORT",
+  "reportedAt": "2027-01-01T14:58:49Z",
   "source": "CruiseMapper (AIS; approximate timestamp)",
-  "lastKnownSpeedKnots": 19.5,
+  "lastKnownSpeedKnots": 14.6,
   "lastKnownMotionAt": "2026-10-30T11:27:36Z",
   "lastKnownCourseDegrees": 56.9
 }
