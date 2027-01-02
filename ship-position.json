@@ -1,14 +1,14 @@
 {
   "mmsi": 311000267,
-  "lat": -18.55595,
-  "lon": 168.38428,
-  "speedKnots": 13.0,
+  "lat": -17.9101,
+  "lon": 167.29449,
+  "speedKnots": 17.4,
   "courseDegrees": null,
-  "destination": "PORT",
-  "destinationCode": "PORT",
-  "reportedAt": "2027-01-01T14:58:49Z",
+  "destination": null,
+  "destinationCode": null,
+  "reportedAt": "2027-01-02T09:43:09Z",
   "source": "CruiseMapper (AIS; approximate timestamp)",
-  "lastKnownSpeedKnots": 14.6,
+  "lastKnownSpeedKnots": 13.0,
   "lastKnownMotionAt": "2026-10-30T11:27:36Z",
   "lastKnownCourseDegrees": 56.9
 }
